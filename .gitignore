@@ -1,0 +1,11 @@
+src/
+build/
+*.cpp
+*.h
+*.hpp
+*.obj
+*.pdb
+*.ilk
+CMakeLists.txt
+build-release.bat
+PixelPulse_configs.ini
