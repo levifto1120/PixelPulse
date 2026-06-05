@@ -1,6 +1,6 @@
 # PixelPulse(TM)
 
-PixelPulse is a small native Windows utility that draws a transparent FOV overlay and monitors pixel changes inside it.
+PixelPulse is a small native Windows utility that draws a transparent FOV overlay and monitors pixel changes inside it. AKA a Universal triggerbot
 
 ## Creation Note
 
